@@ -183,4 +183,5 @@ body {
 
 /* Modo claro */
 body.tema-claro {
-    background-color:
+    background-color: white;
+ };
