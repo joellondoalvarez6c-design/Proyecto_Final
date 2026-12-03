@@ -11,7 +11,10 @@
     <!-- BARRA SUPERIOR -->
     <header class="navbar">
         <div class="logo">JL</div>
-        <nav>
+        <nav class="menu">
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#proyectos">Mis proyectos</a>
+            <a href="#contacto">Contáctame</a>
             <button id="btn-tema" class="btn-tema">Modo oscuro</button>
         </nav>
     </header>
@@ -30,6 +33,12 @@
         <div class="hero-foto">
             <img src="img/WhatsApp Image 2026-11-30 at 12.17.35 PM.jpeg" alt="Foto de perfil">
         </div>
+    </section>
+
+    <!-- SECCIÓN SOBRE MÍ -->
+    <section id="sobre-mi" class="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p>Soy estudiante de Análisis y Desarrollo de Software, apasionado por la creación de sitios web ordenados, atractivos y fáciles de usar[cite: p13n-ltm]. Me enfoco en escribir código claro usando tecnologías fundamentales como HTML, CSS y JavaScript para construir soluciones funcionales.</p>
     </section>
 
     <!-- TUS 6 PROYECTOS -->
@@ -86,9 +95,22 @@
         <h2>Contáctame</h2>
         
         <div class="datos-contacto">
-            <p><strong>Celular</strong> <a href="https://wa.me/573006646984" target="_blank">300 664 6984</a></p>
+            <p><strong>Celular:</strong> <a href="https://wa.me/573006646984" target="_blank">300 664 6984</a></p>
             <p><strong>Correo:</strong> <a href="mailto:joellondoalvarez6.c@gmail.com">joellondoalvarez6.c@gmail.com</a></p>
         </div>
+
+        <form class="formulario-contacto">
+            <label for="nombre">Tu nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+
+            <label for="correo">Tu correo:</label>
+            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+            <button type="submit" class="btn-azul">Enviar mensaje</button>
+        </form>
     </section>
 
     <!-- PIE DE PÁGINA -->
